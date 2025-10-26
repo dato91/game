@@ -20,9 +20,9 @@ function newgame() {
 
 useEffect(() => {
   if (leftPlayer >= 50) {
-    alert("Player 1 Wins!") ;
+    alert("Player 1 Winner!") ;
   } else if (rightPlayer >= 50) {
-    alert("Player 2 Wins!");
+    alert("Player 2 Winner!");
   }
 }, [leftPlayer, rightPlayer]);
 
