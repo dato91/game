@@ -7,6 +7,7 @@ const [player, setPlayer] = useState(false);
 const [leftPlayer, setLeftPlayer] = useState(0);
 const [rightPlayer, setRightPlayer] = useState(0);
 
+console.log('test');
 function newgame() {
   
   setCurrent(0);
